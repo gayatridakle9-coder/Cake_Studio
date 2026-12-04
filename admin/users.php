@@ -1,0 +1,3 @@
+<?php
+require "../config/db.php";$page_title="Customers";require "header.php";$result=mysqli_query($conn,"SELECT user_id,name,email,phone,created_at FROM users ORDER BY user_id DESC");?>
+<h1>Customers</h1><div class="table-responsive"><table class="table"><thead><tr><th>ID</th><th>Name</th><th>Email</th><th>Phone</th><th>Joined</th></tr></thead><tbody><?php while($u=mysqli_fetch_assoc($result)): ?><tr><td><?= $u['user_id'] ?></td><td><?= htmlspecialchars($u['name']) ?></td><td><?= htmlspecialchars($u['email']) ?></td><td><?= htmlspecialchars($u['phone']) ?></td><td><?= htmlspecialchars($u['created_at']) ?></td></tr><?php endwhile; ?></tbody></table></div><?php require "footer.php"; ?>

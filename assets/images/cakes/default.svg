@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650">
+<defs><linearGradient id="g" x1="0" x2="1"><stop stop-color="#f4c7d5"/><stop offset="1" stop-color="#ffe9df"/></linearGradient></defs>
+<rect width="100%" height="100%" fill="url(#g)"/><circle cx="450" cy="280" r="120" fill="#fff" opacity=".7"/>
+<text x="50%" y="57%" text-anchor="middle" font-family="Arial" font-size="42" fill="#8f3f5c">Cake Studio</text>
+</svg>
